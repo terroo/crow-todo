@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!-- 
+  Docs:
+    https://daisyui.com/components/hero/ 
+    https://daisyui.com/docs/utilities/#glass
+    https://tailwindcss.com/
+    https://v3.tailwindcss.com/docs/font-size
+
+  Exemplo para form login:
+    https://tailwindcss.com/plus/ui-blocks/application-ui/forms/sign-in-forms
+-->
+<html lang="pt-br" data-theme="dark">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo++ :: Login</title>
+    <link href="/static/css/daisyui5.css" rel="stylesheet" type="text/css" />
+    <script src="/static/js/browser4.js"></script>
+    <link rel="stylesheet" href="/static/css/themes.css">
+    <style>
+.hero {
+  /*background-image: radial-gradient(circle, #888 1px, transparent 1px);
+    background-size: 20px 20px;*/
+}
+.card-bordered {
+  border: 1px solid #333;
+}
+    </style>
+  </head>
+  <body>
+    <div id="main">
+
+      <div class="hero bg-base-200 min-h-screen">
+        <div class="hero-content flex-col lg:flex-row-reverse w-full max-w-md">
+
+          <!--<div class="card bg-base-100 w-full max-w-xl shrink-0 shadow-2xl border-gray-500 glass">-->
+          <div class="card bg-base-100 w-full max-w-xl shrink-0 shadow-2xl card-bordered">
+            <div class="card-body">
+              <form action="/login" method="POST" class="fieldset">
+                <label class="label" for="mid">Email</label>
+                <input type="email" name="mid" id="mid" class="input w-full focus:outline-none focus:border-gray-400 focus:shadow-none" placeholder="Email" />
+                <label class="label" for="mpass">Password</label>
+                <input type="password" name="mpass" id="mpass" class="input w-full focus:outline-none focus:border-gray-400 focus:shadow-none" placeholder="Password" />
+                <div>
+                  <a href="./" class="link link-hover">Esqueceu a senha?</a>
+                </div>
+                <input type="submit" name="mlogar" value="Logar" class="btn btn-primary mt-4">
+              </form>
+              <h1 class="text-secondary text-center text-base">{{ error }}</h1>
+            </div>
+          </div>
+
+          </div>
+        </div>
+
+      </div><!-- #main -->
+
+  </body>
+</html>
+
