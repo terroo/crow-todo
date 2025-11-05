@@ -5,10 +5,6 @@ A web application for task management, developed with Crow C++, MySQL, and Tailw
 
 ---
 
-# [🇬🇧 README in English here](./README-en.md)
-
----
-
 # 💻 Step-by-step to run on your machine ↓
 > Windows and Unix-Like (macOS, GNU/Linux, \*BSD, Haiku,...)
 
