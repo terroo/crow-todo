@@ -129,5 +129,5 @@ INSERT INTO `login` VALUES (NULL,'SEU NOME','SOBRENOME','SEU_USUARIO@EMAIL.COM',
 
 ---
 
-## 📹 [Série de vídeos](https://bit.ly/CrowTodoPlaylist) que mostram como `crow-todo`/ToDo++ foi feito:
-### ▶︎•၊၊||၊|။||||။၊|။• <https://bit.ly/CrowTodoPlaylist>
+## 📹 [Série de vídeos]([https://bit.ly/CrowTodoPlaylist](https://www.youtube.com/watch?v=8rUIkUj7fjk&list=PLUJBQEDDLNcmn_qxFhZYa02Y_gHDBXfly&index=24)) que mostram como `crow-todo`/ToDo++ foi feito:
+### [▶︎•၊၊||၊|။||||။၊|။•](https://www.youtube.com/watch?v=8rUIkUj7fjk&list=PLUJBQEDDLNcmn_qxFhZYa02Y_gHDBXfly&index=24)
